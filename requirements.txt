@@ -1,7 +1,9 @@
 # Resistor Analyzer — Python dependencies
 # Install with:  pip install -r requirements.txt
 
-streamlit>=1.35.0
-opencv-python-headless>=4.9.0.80
-numpy>=1.26.0
-Pillow>=10.3.0
+streamlit>=1.20
+opencv-python>=4.7
+numpy>=1.23
+scikit-learn>=1.1
+pandas>=1.4
+matplotlib>=3.5
